@@ -22,11 +22,19 @@ jobs:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
         run: python3 .github/scripts/waka_heatmap.py
 
+      - name: Version image links
+        # A new ?v= per image change makes browsers fetch the fresh SVG instead of a cached one.
+        run: |
+          for f in heatmap heatmap-dark; do
+            v=$(sha1sum "waka/$f.svg" | cut -c1-8)
+            sed -E -i "s#\./waka/$f\.svg(\?v=[0-9a-f]+)?\"#./waka/$f.svg?v=$v\"#" README.md
+          done
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add waka
+          git add waka README.md
           git diff --cached --quiet && exit 0
           git commit -m "Update WakaTime heatmap"
           git pull --rebase
