@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="751" height="187" viewBox="0 0 751 187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <rect x="0.5" y="0.5" width="750" height="186" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
-<text x="16" y="24" font-size="14" font-weight="600" fill="#1f2328">878h 56m of coding in the last year</text>
+<text x="16" y="24" font-size="14" font-weight="600" fill="#1f2328">879h 16m of coding in the last year</text>
 <text x="72" y="44" font-size="12" fill="#1f2328">Jan</text>
 <text x="137" y="44" font-size="12" fill="#1f2328">Feb</text>
 <text x="189" y="44" font-size="12" fill="#1f2328">Mar</text>
@@ -110,7 +110,7 @@
 <rect x="215" y="52" width="10" height="10" rx="2" fill="#acd5f2"><title>55m on Mar 15, 2026</title></rect>
 <rect x="215" y="65" width="10" height="10" rx="2" fill="#527ba0"><title>4h 19m on Mar 16, 2026</title></rect>
 <rect x="215" y="78" width="10" height="10" rx="2" fill="#7fa8c9"><title>1h 31m on Mar 17, 2026</title></rect>
-<rect x="215" y="91" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 36m on Mar 18, 2026</title></rect>
+<rect x="215" y="91" width="10" height="10" rx="2" fill="#527ba0"><title>2h 36m on Mar 18, 2026</title></rect>
 <rect x="215" y="104" width="10" height="10" rx="2" fill="#acd5f2"><title>25m on Mar 19, 2026</title></rect>
 <rect x="215" y="117" width="10" height="10" rx="2" fill="#527ba0"><title>3h 2m on Mar 20, 2026</title></rect>
 <rect x="215" y="130" width="10" height="10" rx="2" fill="#254e77"><title>6h 19m on Mar 21, 2026</title></rect>
@@ -169,7 +169,7 @@
 <rect x="319" y="91" width="10" height="10" rx="2" fill="#acd5f2"><title>6m on May 13, 2026</title></rect>
 <rect x="319" y="104" width="10" height="10" rx="2" fill="#254e77"><title>5h 52m on May 14, 2026</title></rect>
 <rect x="319" y="117" width="10" height="10" rx="2" fill="#254e77"><title>7h 42m on May 15, 2026</title></rect>
-<rect x="319" y="130" width="10" height="10" rx="2" fill="#527ba0"><title>4h 38m on May 16, 2026</title></rect>
+<rect x="319" y="130" width="10" height="10" rx="2" fill="#254e77"><title>4h 38m on May 16, 2026</title></rect>
 <rect x="332" y="52" width="10" height="10" rx="2" fill="#254e77"><title>7h 33m on May 17, 2026</title></rect>
 <rect x="332" y="65" width="10" height="10" rx="2" fill="#254e77"><title>4h 39m on May 18, 2026</title></rect>
 <rect x="332" y="78" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 24m on May 19, 2026</title></rect>
@@ -362,7 +362,7 @@
 <rect x="683" y="52" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Nov 22, 2026</title></rect>
 <rect x="683" y="65" width="10" height="10" rx="2" fill="#254e77"><title>4h 55m on Nov 23, 2026</title></rect>
 <rect x="683" y="78" width="10" height="10" rx="2" fill="#7fa8c9"><title>1h 27m on Nov 24, 2026</title></rect>
-<rect x="683" y="91" width="10" height="10" rx="2" fill="#acd5f2"><title>59m on Nov 25, 2026</title></rect>
+<rect x="683" y="91" width="10" height="10" rx="2" fill="#7fa8c9"><title>59m on Nov 25, 2026</title></rect>
 <rect x="683" y="104" width="10" height="10" rx="2" fill="#acd5f2"><title>56m on Nov 26, 2026</title></rect>
 <rect x="683" y="117" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 28m on Nov 27, 2026</title></rect>
 <rect x="683" y="130" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Nov 28, 2026</title></rect>
@@ -384,8 +384,9 @@
 <rect x="722" y="65" width="10" height="10" rx="2" fill="#527ba0"><title>2h 50m on Dec 14, 2026</title></rect>
 <rect x="722" y="78" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 4m on Dec 15, 2026</title></rect>
 <rect x="722" y="91" width="10" height="10" rx="2" fill="#527ba0"><title>2h 42m on Dec 16, 2026</title></rect>
-<rect x="722" y="104" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Dec 17, 2026</title></rect>
-<text x="46" y="174" font-size="12" fill="#59636e">292 active days · tracked by WakaTime</text>
+<rect x="722" y="104" width="10" height="10" rx="2" fill="#acd5f2"><title>21m on Dec 17, 2026</title></rect>
+<rect x="722" y="117" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Dec 18, 2026</title></rect>
+<text x="46" y="174" font-size="12" fill="#59636e">293 active days · tracked by WakaTime</text>
 <text x="630" y="174" font-size="12" text-anchor="end" fill="#59636e">Less</text>
 <rect x="636" y="165" width="10" height="10" rx="2" fill="#ebedf0"/>
 <rect x="649" y="165" width="10" height="10" rx="2" fill="#acd5f2"/>
