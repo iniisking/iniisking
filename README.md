@@ -101,15 +101,15 @@ final ini = Engineer(
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 December 2026 - To: 17 December 2026
+From: 11 December 2026 - To: 18 December 2026
 
-Total Time: 6 hrs 47 mins
+Total Time: 6 hrs 12 mins
 
-Other        5 hrs 10 mins         ██████████▓░░░░░░░░░░░░░░   43.28 %
-JavaScript   3 hrs 42 mins         ███████▓░░░░░░░░░░░░░░░░░   30.90 %
-Text         1 hr 2 mins           ██▒░░░░░░░░░░░░░░░░░░░░░░   08.75 %
-Dart         47 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.62 %
-JSON         40 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.59 %
+Other        4 hrs 23 mins         ██████████▒░░░░░░░░░░░░░░   41.44 %
+JavaScript   3 hrs 33 mins         ████████▒░░░░░░░░░░░░░░░░   33.51 %
+Text         1 hr 1 min            ██▒░░░░░░░░░░░░░░░░░░░░░░   09.67 %
+JSON         39 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.17 %
+Python       22 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 %
 ```
 
 <!--END_SECTION:waka-->
