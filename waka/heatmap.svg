@@ -386,6 +386,7 @@
 <rect x="722" y="91" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 26m on Dec 23, 2026</title></rect>
 <rect x="722" y="104" width="10" height="10" rx="2" fill="#7fa8c9"><title>2h 10m on Dec 24, 2026</title></rect>
 <rect x="722" y="117" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Dec 25, 2026</title></rect>
+<rect x="722" y="130" width="10" height="10" rx="2" fill="#ebedf0"><title>No coding on Dec 26, 2026</title></rect>
 <text x="46" y="174" font-size="12" fill="#59636e">293 active days · tracked by WakaTime</text>
 <text x="630" y="174" font-size="12" text-anchor="end" fill="#59636e">Less</text>
 <rect x="636" y="165" width="10" height="10" rx="2" fill="#ebedf0"/>
