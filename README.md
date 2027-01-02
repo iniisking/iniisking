@@ -92,8 +92,8 @@ final ini = Engineer(
 ### ⏱️ A year in code
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./waka/heatmap-dark.svg?v=535de114" />
-  <img alt="WakaTime coding activity heatmap" src="./waka/heatmap.svg?v=6b42ccc9" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./waka/heatmap-dark.svg?v=008b0b23" />
+  <img alt="WakaTime coding activity heatmap" src="./waka/heatmap.svg?v=ac5ddb76" width="100%" />
 </picture>
 
 <sub>This week, by language:</sub>
